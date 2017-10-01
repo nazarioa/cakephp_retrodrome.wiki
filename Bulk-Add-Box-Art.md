@@ -3,6 +3,7 @@
 **Scheme:** game-name-country-rev-lic-art.png
 
 **Example values for each section:**
+
 **game-name:** game-name
 **country:** usa, jap
 **rev (revision):** rev-a, rev-b
